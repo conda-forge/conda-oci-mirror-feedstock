@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.0"
+  version: "0.4.0"
 
 package:
   name: conda-oci-mirror
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/channel-mirrors/conda-oci-mirror/archive/v${{ version }}.tar.gz
-  sha256: 957b13cacdea4064f8ecff3178829377f9f9db5ad57ae0684725cd0f01f31b0c
+  sha256: 419078e0a82fb7d56855ffde25b73f1b850f5bc740492fb3c2a7abe8583f6ce0
 
 build:
   number: 0
