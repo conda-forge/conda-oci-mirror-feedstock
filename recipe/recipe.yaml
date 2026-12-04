@@ -30,7 +30,7 @@ requirements:
     - python >=${{ python_min }}
     - click
     - requests
-    - oras-py ==0.1.14
+    - oras-py >=0.2.43,<0.3
     - conda-package-handling
     - zstandard
     - packaging
