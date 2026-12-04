@@ -44,7 +44,9 @@ tests:
         - conda_oci_mirror.mirror
         - conda_oci_mirror.repo
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
   - script:
       - conda-oci --help
     requirements:
